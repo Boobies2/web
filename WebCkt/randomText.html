@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ASCII Animation</title>
+    <style>
+        #animation-container {
+            font-family: 'Courier New', monospace;
+            white-space: pre;
+            font-size: 12px;
+            line-height: 1;
+            background: white;
+            color: blue;
+          
+            width: fit-content;
+        }
+        body {
+            background: #333;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="animation-container"></div>
+    
+    <script>
+        class ASCIIAnimator {
+            constructor(frames, container) {
+                this.frames = frames;
+                this.container = container;
+                this.currentFrame = 0;
+                this.animationId = null;
+            }
+            
+            start() {
+                const animate = () => {
+                    this.container.textContent = this.frames[this.currentFrame];
+                    this.currentFrame = (this.currentFrame + 1) % this.frames.length;
+                    this.animationId = setTimeout(animate, 50);
+                };
+                animate();
+            }
+            
+            stop() {
+                if (this.animationId) {
+                    clearTimeout(this.animationId);
+                }
+            }
+        }
+
+        const cubeFrames = [];
+
+        function generateCubeFrames() {
+            const size = 30;
+            const frames = 60;
+            
+            for (let frame = 0; frame < frames; frame++) {
+                const angle = (frame / frames) * Math.PI * 2;
+                let cubeFrame = '';
+                
+                for (let y = -size; y <= size; y++) {
+                    let line = '';
+                    for (let x = -size; x <= size; x++) {
+                        const rotatedX = x - Math.cos(angle) - y - Math.sin(angle);
+                        const rotatedY = x + Math.sin(angle) + y + Math.cos(angle);
+                        
+                        if (Math.abs(rotatedX) <= size/2 && Math.abs(rotatedY) <= size/2) {
+                            line += '#';
+                        } else {
+                            line += ' ';
+                        }
+                    }
+                    cubeFrame += line + '\n';
+                }
+                cubeFrames.push(cubeFrame);
+            }
+        }
+
+        generateCubeFrames();
+
+        const container = document.getElementById('animation-container');
+        const animator = new ASCIIAnimator(cubeFrames, container);
+        animator.start();
+    </script>
+</body>
+</html>

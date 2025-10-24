@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Центр Компьютерных Технологий - инновационная IT платформа нового поколения">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/user.css">
+</head>
+<body>
+    <!-- Шапка сайта -->
+    <header class="header" role="banner">
+        <div class="container">
+            <!-- Левая часть - меню и лого -->
+            <div class="left-section">
+                <!-- Логотип -->
+                <div class="logo-section" aria-label="Логотип Центра Компьютерных Технологий">
+                    <div class="letter-block">Ц</div>
+                    <div class="letter-block">К</div>
+                    <div class="letter-block">Т</div>
+                </div>
+
+                <!-- Навигационное меню -->
+                <nav class="dropdown" aria-label="Основная навигация">
+                    <button class="dropdown-btn" aria-expanded="false" aria-controls="dropdown-menu">▼ </button>
+                    <div class="dropdown-content" id="dropdown-menu" role="menu">
+                        <a href="#services" role="menuitem">Услуги</a>
+                        <a href="#prices" role="menuitem">Цены</a>
+                        <a href="#about" role="menuitem">О компании</a>
+                        <a href="#contacts" role="menuitem">Контакты</a>
+                    </div>
+                </nav>
+            </div>
+
+            <!-- Центральная часть - поиск -->
+            <div class="search-section">
+                <form role="search">
+                    <label for="search-input" class="visually-hidden">Поиск по сайту</label>
+                    <input type="text" id="search-input" class="search-input" placeholder="Поиск...">
+                </form>
+            </div>
+
+            <!-- Правая часть - иконки -->
+            <div class="right-section">
+                <a href="#" class="icon-block" aria-label="Уведомления">
+                    <span class="icon" aria-hidden="true">🔔</span>
+                </a>
+                <a href="#" class="icon-block" aria-label="Сообщения">
+                    <span class="icon" aria-hidden="true">✉️</span>
+                </a>
+                <a href="#" class="icon-block" aria-label="Настройки">
+                    <span class="icon" aria-hidden="true">⚙️</span>
+                </a>
+                <a href="#" class="icon-block" aria-label="Профиль пользователя" id="profile-icon">
+                    <span class="icon" aria-hidden="true">👤</span>
+                </a>
+            </div>
+        </div>
+    </header>
+    <div id="animation-container"></div>
+    <!-- Основной контент -->
+    <main>
+        
+        <!-- Герой-секция с анимацией -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="animation">
+                        <div class="animation-main">
+                            <h1 id="hero-title" class="animation-text" id="animated-text-1">ЦЕНТР</h1>
+                            <h1 class="animation-text" id="animated-text-1">КОМПЬЮТЕРНЫХ</h1>  
+                            <h1 class="animation-text" id="animated-text-1">ТЕХНОЛОГИЙ</h1>
+                        </div>
+                    </div>
+                
+                    <div class="morph-container">
+                        <pre class="morph-section"></pre>
+                        
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Секция услуг -->
+        <section id="services" class="services" aria-labelledby="services-title">
+            <div class="container">
+                <h2 id="services-title" class="section-title" id="anim-text"  >
+                    <span id="a3">ЧТО МЫ ПРЕДЛАГАЕМ</span>
+                    <button id="toggle-cards" class="toggle-button" id="anim-text">Показать услуги</button>
+                </h2>
+                <div id="cards-container" class="slider">
+                    <div class="service-card">
+                        <h3 class="card-title"><span id="a4">Разработка</span></h3>
+                        <div class="card-content">
+                            <p class="card-text">Современные технологии и фреймворки для создания инновационных решений</p>
+                            <div class="card-img">Иконка</div>
+                        </div>
+                        <button class="card-button">Подробнее</button>
+                    </div>
+                    <div class="service-card">
+                        <h3 class="card-title"><span id="a5">Разработка</span></h3>
+                        <div class="card-content">
+                            <p class="card-text">Современные технологии и фреймворки для создания инновационных решений</p>
+                            <div class="card-img">Иконка</div>
+                        </div>
+                        <button class="card-button">Подробнее</button>
+                    </div>
+                    <div class="service-card">
+                        <h3 class="card-title"><span id="a6">Разработка</span></h3>
+                        <div class="card-content">
+                            <p class="card-text">Современные технологии и фреймворки для создания инновационных решений</p>
+                            <div class="card-img">Иконка</div>
+                        </div>
+                        <button class="card-button">Подробнее</button>
+                    </div>
+                    <div class="service-card">
+                        <h3 class="card-title"><span id="a7">Разработка</span></h3>
+                        <div class="card-content">
+                            <p class="card-text">Современные технологии и фреймворки для создания инновационных решений</p>
+                            <div class="card-img">Иконка</div>
+                        </div>
+                        <button class="card-button">Подробнее</button>
+                    </div>
+                    <div class="service-card">
+                        <h3 class="card-title"><span id="a8">Разработка</span></h3>
+                        <div class="card-content">
+                            <p class="card-text">Современные технологии и фреймворки для создания инновационных решений</p>
+                            <div class="card-img">Иконка</div>
+                        </div>
+                        <button class="card-button">Подробнее</button>
+                    </div>
+                    <div class="service-card">
+                        <h3 class="card-title"><span id="a9">Разработка</span></h3>
+                        <div class="card-content">
+                            <p class="card-text">Современные технологии и фреймворки для создания инновационных решений</p>
+                            <div class="card-img">Иконка</div>
+                        </div>
+                        <button class="card-button">Подробнее</button>
+                    </div>
+                    <div class="service-card">
+                        <h3 class="card-title"><span id="a10">Разработка</span></h3>
+                        <div class="card-content">
+                            <p class="card-text">Современные технологии и фреймворки для создания инновационных решений</p>
+                            <div class="card-img">Иконка</div>
+                        </div>
+                        <button class="card-button">Подробнее</button>
+                    </div>
+                    <div class="service-card">
+                        <h3 class="card-title"><span id="a11">Разработка</span></h3>
+                        <div class="card-content">
+                            <p class="card-text">Современные технологии и фреймворки для создания инновационных решений</p>
+                            <div class="card-img">Иконка</div>
+                        </div>
+                        <button class="card-button">Подробнее</button>
+                    </div>
+                    <div class="service-card">
+                        <h3 class="card-title"><span id="a12">Разработка</span></h3>
+                        <div class="card-content">
+                            <p class="card-text">Современные технологии и фреймворки для создания инновационных решений</p>
+                            <div class="card-img">Иконка</div>
+                        </div>
+                        <button class="card-button">Подробнее</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+<!-- Секция "О нас" -->
+    <section id="about" class="about" aria-labelledby="about-title">
+        <div class="container">
+            <h2 id="about-title" class="section-title"><span id="a2">О НАС</span></h2>
+            <p>ksbckjasdbcasbdcjbkjdcbkjewbcbasbckjdas</p>
+            <!-- Слайдер -->
+            <div class="slider-container">
+                <div class="slider-nav">
+                    <div class="slider-nav-item active" data-target="team"><span id="a19">Наша команда</span></div>
+                    <div class="slider-nav-item" data-target="contacts"><span id="a13">Контакты</span></div>
+                    <div class="slider-nav-item" data-target="partners"><span id="a14">Партнёры</span></div>
+                    <div class="slider-nav-item" data-target="licenses"><span id="a15">Лицензии</span></div>
+                    <div class="slider-nav-item" data-target="documents"><span id="a16">Документы</span></div>
+                    <div class="slider-nav-item" data-target="projects"><span id="a17">Проекты</span></div>
+                    <div class="slider-nav-item" data-target="news"><span id="a18">Новости</span></div>
+                </div>
+                
+                <div class="slider-content">
+                    <!-- Панель "Наша команда" -->
+                    <div id="team" class="slider-panel active">
+                        <div class="team-grid">
+                            <div class="team-member">
+                                <img src="media\img\team.jpg" alt="Николай Звонцев">
+                                <h3>Николай Звонцев</h3>
+                                <p>Шеф</p>
+                            </div>
+                            <div class="team-member">
+                                <img src="media\img\team.jpg" alt="Андрей Петров">
+                                <h3>Андрей Петров</h3>
+                                <p>Новости</p>
+                            </div>
+                            <div class="team-member">
+                                <img src="media\img\team.jpg" alt="Илья ">
+                                <h3>Илья</h3>
+                                <p>Выезды</p>
+                            </div>
+                            <div class="team-member">
+                                <img src="media\img\team.jpg" alt="Никита Козёл">
+                                <h3>Никита Козёл</h3>
+                                <p>Козёл</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Панель "Контакты" -->
+                    <div id="contacts" class="slider-panel">
+                        <div class="contact-info">
+                            <div class="contact-card">
+                                <h3>Адрес</h3>
+                                <p>г. Владивосток, ул. Карла Либнехта, д. 10а</p>
+                                <p>Пн-Пт: 9:00-18:00</p>
+                            </div>
+                            <div class="contact-card">
+                                <h3>Телефон</h3>
+                                <p>+7 (423) 123-45-67</p>
+                                <p>+7 (423) 123-45-68</p>
+                            </div>
+                            <div class="contact-card">
+                                <h3>Email</h3>
+                                <p>info@example.com</p>
+                                <p>support@example.com</p>
+                            </div>
+                            <div class="contact-card" style="width: 1110px;">
+                                <div style="position:relative;overflow:hidden; border: #eee; border-radius: 15px;"><a href="https://yandex.ru/maps/org/tsentr_kompyuternykh_tekhnologiy/202105381763/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:0px;">Центр Компьютерных Технологий</a><a href="https://yandex.ru/maps/75/vladivostok/category/it_company/184106174/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:14px;">IT-компания во Владивостоке</a><a href="https://yandex.ru/maps/75/vladivostok/category/software_companies/184105776/?utm_medium=mapframe&utm_source=maps" style="color:#eee;font-size:12px;position:absolute;top:28px;">Программное обеспечение во Владивостоке</a><iframe src="https://yandex.ru/map-widget/v1/?ll=131.901964%2C43.115536&mode=search&oid=202105381763&ol=biz&sll=131.885485%2C43.115536&sspn=0.120163%2C0.050241&text=%D1%86%D0%B5%D0%BD%D1%82%D1%80%20%D0%BA%D0%BE%D0%BC%D0%BF%D1%8C%D1%8E%D1%82%D0%B5%D1%80%D0%BD%D1%8B%D1%85%20%D1%82%D0%B5%D1%85%D0%BD%D0%BE%D0%BB%D0%BE%D0%B3%D0%B8%D0%B9&z=14" width="1200" height="400" frameborder="0" allowfullscreen="true" style="position:relative;"></iframe></div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Панель "Партнёры" -->
+                    <div id="partners" class="slider-panel">
+                        <div class="partners-grid">
+                            <div class="partner-logo">
+                                <img src="https://via.placeholder.com/100x60" alt="Партнер 1">
+                            </div>
+                            <div class="partner-logo">
+                                <img src="https://via.placeholder.com/100x60" alt="Партнер 2">
+                            </div>
+                            <div class="partner-logo">
+                                <img src="https://via.placeholder.com/100x60" alt="Партнер 3">
+                            </div>
+                            <div class="partner-logo">
+                                <img src="https://via.placeholder.com/100x60" alt="Партнер 4">
+                            </div>
+                            <div class="partner-logo">
+                                <img src="https://via.placeholder.com/100x60" alt="Партнер 5">
+                            </div>
+                            <div class="partner-logo">
+                                <img src="https://via.placeholder.com/100x60" alt="Партнер 6">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Панель "Лицензии" -->
+                    <div id="licenses" class="slider-panel">
+                        <div class="licenses-grid">
+                            <div class="license-item">
+                                <img src="https://via.placeholder.com/300x200" alt="Лицензия 1">
+                                <div class="license-info">
+                                    <h3>Лицензия на образовательную деятельность</h3>
+                                    <p>№12345 от 12.03.2020</p>
+                                </div>
+                            </div>
+                            <div class="license-item">
+                                <img src="https://via.placeholder.com/300x200" alt="Лицензия 2">
+                                <div class="license-info">
+                                    <h3>Сертификат соответствия</h3>
+                                    <p>№67890 от 15.07.2021</p>
+                                </div>
+                            </div>
+                            <div class="license-item">
+                                <img src="https://via.placeholder.com/300x200" alt="Лицензия 3">
+                                <div class="license-info">
+                                    <h3>Лицензия ФСТЭК</h3>
+                                    <p>№54321 от 22.11.2019</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Панель "Документы" -->
+                    <div id="documents" class="slider-panel">
+                        <div class="documents-list">
+                            <div class="document-item">
+                                <div class="document-icon">PDF</div>
+                                <div>
+                                    <h3>Устав компании</h3>
+                                    <p>Размер: 2.5 МБ</p>
+                                </div>
+                            </div>
+                            <div class="document-item">
+                                <div class="document-icon">DOC</div>
+                                <div>
+                                    <h3>Политика конфиденциальности</h3>
+                                    <p>Размер: 1.8 МБ</p>
+                                </div>
+                            </div>
+                            <div class="document-item">
+                                <div class="document-icon">PDF</div>
+                                <div>
+                                    <h3>Свидетельство о регистрации</h3>
+                                    <p>Размер: 3.2 МБ</p>
+                                </div>
+                            </div>
+                            <div class="document-item">
+                                <div class="document-icon">XLS</div>
+                                <div>
+                                    <h3>Финансовая отчетность</h3>
+                                    <p>Размер: 4.1 МБ</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Панель "Проекты" -->
+                    <div id="projects" class="slider-panel">
+                        <div class="projects-grid">
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/400x250" alt="Проект 1">
+                                <div class="project-info">
+                                    <h3>Автоматизация торговой сети</h3>
+                                    <p>Внедрение системы управления товарооборотом для сети магазинов</p>
+                                </div>
+                            </div>
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/400x250" alt="Проект 2">
+                                <div class="project-info">
+                                    <h3>Разработка CRM-системы</h3>
+                                    <p>Создание корпоративной системы управления клиентами</p>
+                                </div>
+                            </div>
+                            <div class="project-card">
+                                <img src="https://via.placeholder.com/400x250" alt="Проект 3">
+                                <div class="project-info">
+                                    <h3>Миграция в облако</h3>
+                                    <p>Перенос инфраструктуры компании на облачную платформу</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Панель "Новости" -->
+                    <div id="news" class="slider-panel">
+                        <div class="news-list">
+                            <div class="news-item">
+                                <div class="news-date">
+                                    <div class="day">15</div>
+                                    <div class="month">Марта 2023</div>
+                                </div>
+                                <div class="news-content">
+                                    <h3>Открытие нового офиса в Москве</h3>
+                                    <p>Мы рады сообщить об открытии нашего нового офиса в столице. Это важный шаг в развитии компании.</p>
+                                </div>
+                            </div>
+                            <div class="news-item">
+                                <div class="news-date">
+                                    <div class="day">02</div>
+                                    <div class="month">Февраля 2023</div>
+                                </div>
+                                <div class="news-content">
+                                    <h3>Запуск нового продукта</h3>
+                                    <p>Представляем нашу новую разработку - систему автоматизации бизнес-процессов.</p>
+                                </div>
+                            </div>
+                            <div class="news-item">
+                                <div class="news-date">
+                                    <div class="day">20</div>
+                                    <div class="month">Января 2023</div>
+                                </div>
+                                <div class="news-content">
+                                    <h3>Участие в IT-конференции</h3>
+                                    <p>Наша компания приняла участие в ежегодной конференции по информационным технологиям.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <h2 class="section-title"><span id="a1">НАМ ДОВЕРЯЮТ</span></h2>
+            <div class="reviews">
+                <div class="review-item">
+                    <div class="review-header">
+                        <img class="review-avatar" src="https://via.placeholder.com/40" alt="Аватар пользователя">
+                        <h3 class="review-name">Лололошка2004</h3>
+                        
+                    </div>
+                    <div class="review-rating">
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="visually-hidden">Рейтинг: 5 из 5</span>
+                    </div>
+                    <p class="review-text">Отличный сервис! Быстро и качественно выполнили заказ. Рекомендую!</p>
+                </div>
+                <div class="review-item">
+                    <div class="review-header">
+                        <img class="review-avatar" src="https://via.placeholder.com/40" alt="Аватар пользователя">
+                        <h3 class="review-name">Лололошка2004</h3>
+                        
+                    </div>
+                    <div class="review-rating">
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="visually-hidden">Рейтинг: 5 из 5</span>
+                    </div>
+                    <p class="review-text">Отличный сервис! Быстро и качественно выполнили заказ. Рекомендую!</p>
+                </div>
+                <div class="review-item">
+                    <div class="review-header">
+                        <img class="review-avatar" src="https://via.placeholder.com/40" alt="Аватар пользователя">
+                        <h3 class="review-name">Лололошка2004</h3>
+                        
+                    </div>
+                    <div class="review-rating">
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="visually-hidden">Рейтинг: 5 из 5</span>
+                    </div>
+                    <p class="review-text">Отличный сервис! Быстро и качественно выполнили заказ. Рекомендую!</p>
+                </div>
+                
+                <div class="review-item">
+                    <div class="review-header">
+                        <img class="review-avatar" src="https://via.placeholder.com/40" alt="Аватар пользователя">
+                        <h3 class="review-name">Лололошка2004</h3>
+                        
+                    </div>
+                    <div class="review-rating">
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="visually-hidden">Рейтинг: 5 из 5</span>
+                    </div>
+                    <p class="review-text">Отличный сервис! Быстро и качественно выполнили заказ. Рекомендую!</p>
+                </div>
+                <div class="review-item">
+                    <div class="review-header">
+                        <img class="review-avatar" src="https://via.placeholder.com/40" alt="Аватар пользователя">
+                        <h3 class="review-name">Лололошка2004</h3>
+                        
+                    </div>
+                    <div class="review-rating">
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="star" aria-hidden="true">★</span>
+                        <span class="visually-hidden">Рейтинг: 5 из 5</span>
+                    </div>
+                    <p class="review-text">Отличный сервис! Быстро и качественно выполнили заказ. Рекомендую!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно авторизации -->
+    <div id="auth-modal" class="modal" role="dialog" aria-labelledby="auth-modal-title" aria-hidden="true">
+        <div class="modal-content">
+            <button class="modal-close" aria-label="Закрыть модальное окно">×</button>
+            
+            <div class="auth-tabs">
+                <button class="tab-button active" data-tab="login">Вход</button>
+                <button class="tab-button" data-tab="register">Регистрация</button>
+            </div>
+            
+            <!-- Форма входа -->
+            <div id="login-tab" class="tab-content active">
+                <h2 id="auth-modal-title">Вход в аккаунт</h2>
+                <form id="login-form" class="auth-form">
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+                        <input type="email" id="login-email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="login-password">Пароль</label>
+                        <input type="password" id="login-password" name="password" required>
+                        <button type="button" class="toggle-password" aria-label="Показать пароль">👁️</button>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="remember">
+                            <span>Запомнить меня</span>
+                        </label>
+                        <a href="#" class="forgot-password">Забыли пароль?</a>
+                    </div>
+                    <button type="submit" class="auth-submit">Войти</button>
+                </form>
+                <div class="auth-divider">
+                    <span>или войти с помощью</span>
+                </div>
+                <div class="social-auth">
+                    <button class="social-btn google-btn" aria-label="Войти через Google">
+                        <img src="media/icons/google.svg" alt="Google"> Google
+                    </button>
+                </div>
+            </div>
+            
+            <!-- Форма регистрации -->
+            <div id="register-tab" class="tab-content">
+                <h2 id="auth-modal-title">Регистрация</h2>
+                <form id="register-form" class="auth-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="register-firstname">Имя</label>
+                            <input type="text" id="register-firstname" name="firstname" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="register-lastname">Фамилия</label>
+                            <input type="text" id="register-lastname" name="lastname" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-email">Email</label>
+                        <input type="email" id="register-email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-password">Пароль</label>
+                        <input type="password" id="register-password" name="password" required>
+                        <button type="button" class="toggle-password" aria-label="Показать пароль">👁️</button>
+                        <div class="password-strength">
+                            <div class="strength-bar"></div>
+                            <span class="strength-text">Слабый пароль</span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="register-confirm">Подтвердите пароль</label>
+                        <input type="password" id="register-confirm" name="confirm" required>
+                        <button type="button" class="toggle-password" aria-label="Показать пароль">👁️</button>
+                    </div>
+                    <div class="form-options">
+                        <label class="checkbox-label">
+                            <input type="checkbox" name="agree" required>
+                            <span>Я согласен с <a href="#">условиями использования</a> и <a href="#">политикой конфиденциальности</a></span>
+                        </label>
+                    </div>
+                    <button type="submit" class="auth-submit">Зарегистрироваться</button>
+                </form>
+            </div>
+        </div>
+    </div>
+            
+    <!-- Калькулятор стоимости -->
+    <section id="prices" class="calculator" aria-labelledby="calculator-title">
+        <div class="container">
+            <h2 id="calculator-title" class="section-title">ПРЕДВАРИТЕЛЬНЫЙ РАСЧЁТ СТОИМОСТИ</h2>
+            <div class="calculator-form">
+                <div class="calculator-field">
+                    <label for="workstations" class="calculator-label">Количество рабочих станций</label>
+                    <input id="workstations" class="calculator-input" type="number" min="1" max="100" value="10" step="1">
+                    <input id="workstations-slider" class="calculator-slider" type="range" min="1" max="100" value="10" aria-valuetext="10 рабочих станций">
+                </div>
+                
+                <div class="calculator-field">
+                    <label for="virtual-machines" class="calculator-label">Количество виртуальных машин</label>
+                    <input id="virtual-machines" class="calculator-input" type="number" min="0" max="50" value="5" step="1">
+                    <input id="virtual-machines-slider" class="calculator-slider" type="range" min="0" max="50" value="5" aria-valuetext="5 виртуальных машин">
+                </div>
+                
+                <div class="calculator-field">
+                    <label for="servers" class="calculator-label">Количество серверов</label>
+                    <input id="servers" class="calculator-input" type="number" min="0" max="20" value="2" step="1">
+                    <input id="servers-slider" class="calculator-slider" type="range" min="0" max="20" value="2" aria-valuetext="2 сервера">
+                </div>
+                
+                <div class="calculator-result">
+                    <h3 class="calculator-estimate">Примерная стоимость обслуживания:</h3>
+                    <p class="calculator-price" id="calculated-price">500 р</p>
+                    <p class="calculator-note">* Точная стоимость рассчитывается индивидуально</p>
+                    <!-- Кнопка появится здесь автоматически при превышении лимитов -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Подвал сайта -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h2 class="footer-title">CKT</h2>
+                    <p class="footer-description">Инновационная IT платформа нового поколения</p>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Навигация</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Главная</a></li>
+                        <li><a href="#">События</a></li>
+                        <li><a href="#">Команда</a></li>
+                        <li><a href="#">Проекты</a></li>
+                        <li><a href="#">Контакты</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Контакты</h3>
+                    <address class="footer-contacts">
+                        <p><a href="mailto:info@cktvl.ru">info@cktvl.ru</a></p>
+                        <p><a href="tel:+74232302088">+7 (423) 230-20-88</a></p>
+                    </address>
+                </div>
+                
+                <div class="footer-section">
+                    <h3 class="footer-title">Социальные сети</h3>
+                    <div class="social-links">
+                        <a href="#" aria-label="ВКонтакте">
+                            <img src="media/icons/vk.svg" alt="ВКонтакте">
+                        </a>
+                        <a href="#" aria-label="Telegram">
+                            <img src="media/icons/telegram.svg" alt="Telegram">
+                        </a>
+                        <a href="#" aria-label="YouTube">
+                            <img src="media/icons/youtube.svg" alt="YouTube">
+                        </a>
+                        <a href="#" aria-label="GitHub">
+                            <img src="media/icons/github.svg" alt="GitHub">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/ascii.js"></script>
+    <script src="scripts/slider.js"></script>
+</body>
+</html>
